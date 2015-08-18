@@ -1,7 +1,22 @@
 So - this document will examine how to install and configure git cola to work with GitHub.
-* Create an ubuntu desktop (virtual machine) - this machine was a 15.04 desktop running under VirtualBox 5.02
+## Assumptions
+* You have a [GitHub](https://github.com/) account.  Creating an account is really easy so if you don't have one, why not create one now
+* Create an ubuntu desktop (virtual machine)
+  * This machine was a 15.04 desktop running under VirtualBox 5.02
+
+### Installing
 * Install Git Cola : Here's how to install it:
   * From a command prompt issue the command 
-    sudo apt-get install git-cola - 
-  * if you're running ubuntu you can click on this link to [Install SuperTux](apt:supertux)
+  
+        sudo apt-get install git-cola - 
+  * Install using Software Centre - search for git-cola
+  * if you're running ubuntu you can click on this link to [Install SuperTux](apt:git-cola)
+  
+### Configuring
+* do this
+* then this
+* then this
+
+
+
 
