@@ -4,7 +4,7 @@ So - this document will examine how to install and configure git cola to work wi
 * Create an ubuntu desktop (virtual machine)
   * This machine was a 15.04 desktop running under VirtualBox 5.02
 
-### Installing
+### Installing - Linux
 * Install Git Cola : Here's how to install it:
   * From a command prompt issue the command 
   
@@ -18,5 +18,6 @@ So - this document will examine how to install and configure git cola to work wi
 * then this
 
 
-
+### Installing - Windows
+**Windows Required Python to be installed before git-cola will work.**
 
