@@ -10,7 +10,7 @@ So - this document will examine how to install and configure git cola to work wi
   
         sudo apt-get install git-cola - 
   * Install using Software Centre - search for git-cola
-  * if you're running ubuntu you can click on this link to [Install SuperTux](apt:git-cola)
+  * if you're running ubuntu you can click on this link to [Install git-cola](apt:git-cola)
   
 ### Configuring
 * do this
