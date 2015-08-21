@@ -3,7 +3,7 @@ So - this document will examine how to install and configure git cola to work wi
 * You have a [GitHub](https://github.com/) account.  Creating an account is really easy so if you don't have one, why not create one now
 * Create an ubuntu desktop (virtual machine)
   * This machine was a 15.04 desktop running under VirtualBox 5.02
-
+* If you'd like to read a book about git source management, you can view [Pro Git](https://git-scm.com/book/en/v2), or you can buy a physical copy from Amazon.
 ### Installing - Linux
 * Install Git Cola : Here's how to install it:
   * From a command prompt issue the command 
@@ -24,7 +24,16 @@ Once this is complete, the project can be modified through explorer.  Staging yo
 Once you have changes stage you can commit.  This will add a commit record to your local repository.  At this stage Git-cola may present the following error : 
 ![git-cola is not aware of who you are.](https://raw.githubusercontent.com/wiki/computamike/scargo/git-cola1.png)
 
+As the error says, git can be instructed about your identity either globally (The same identity will be used on every git repository that you host on your machine) or locally (your identity will be stored only for that repository)
+
+[This page](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) in the gitbook 
+
+#### Local identity
+This can be set through command line.
+* 
 ----
+
+
 * do this
 * then this
 * then this
@@ -32,4 +41,3 @@ Once you have changes stage you can commit.  This will add a commit record to yo
 
 ### Installing - Windows
 **Windows Required Python to be installed before git-cola will work.**
-
