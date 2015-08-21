@@ -4,6 +4,7 @@ So - this document will examine how to install and configure git cola to work wi
 * Create an ubuntu desktop (virtual machine)
   * This machine was a 15.04 desktop running under VirtualBox 5.02
 * If you'd like to read a book about git source management, you can view [Pro Git](https://git-scm.com/book/en/v2), or you can buy a physical copy from Amazon.
+
 ### Installing - Linux
 * Install Git Cola : Here's how to install it:
   * From a command prompt issue the command 
