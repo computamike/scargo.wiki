@@ -37,8 +37,8 @@ Assumes that you are John Doe, and your email address is johndoe@example.com
 * Open a terminal session
 * Navigate through to the git repository
 
-* git config user.name "John Doe"
-* git config user.email johndoe@example.com 
+* `git config user.name "John Doe"`
+* `git config user.email johndoe@example.com`
 
 
 ----
