@@ -14,6 +14,17 @@ So - this document will examine how to install and configure git cola to work wi
       * This will actually install git-DAG, but the dependancy is git-cola.
   
 ### Configuring
+When launching git-cola for the first time, typically we are going to clone the git repository from github.  
+* Click on Clone 
+* Paste the URL of the Github repository - for scargo this is https://github.com/computamike/scargo 
+* Select a folder to clone into.
+
+Once this is complete, the project can be modified through explorer.  Staging your changes tells git what you want to apply to the repository.
+
+Once you have changes stage you can commit.  This will add a commit record to your local repository.  At this stage Git-cola may present the following error : 
+![git-cola is not aware of who you are.](https://raw.githubusercontent.com/wiki/computamike/scargo/git-cola1.png)
+
+----
 * do this
 * then this
 * then this
