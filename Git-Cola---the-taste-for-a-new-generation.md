@@ -36,11 +36,28 @@ Assumes that you are John Doe, and your email address is johndoe@example.com
 
 * Open a terminal session
 * Navigate through to the git repository
-
 * `git config user.name "John Doe"`
 * `git config user.email johndoe@example.com`
 
+#### Globalidentity
+This can be set through command line.
 
+Assumes that you are John Doe, and your email address is johndoe@example.com 
+
+* Open a terminal session
+* Navigate through to the git repository
+* `git config --global user.name "John Doe"`
+* `git config --global user.email johndoe@example.com`
+
+### Making a change
+Committing a change to git
+
+### Pushing your git change to GitHub
+Click Action
+Click Push
+click Push
+In the OpenSSH popup box, enter your gitHub Username
+In the OpenSSH popup box, enter your gitHub Password
 ----
 
 
