@@ -31,7 +31,16 @@ As the error says, git can be instructed about your identity either globally (Th
 
 #### Local identity
 This can be set through command line.
-* 
+
+Assumes that you are John Doe, and your email address is johndoe@example.com 
+
+* Open a terminal session
+* Navigate through to the git repository
+
+* git config user.name "John Doe"
+* git config user.email johndoe@example.com 
+
+
 ----
 
 
