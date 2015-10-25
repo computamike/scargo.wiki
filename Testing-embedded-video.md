@@ -1,9 +1,7 @@
-https://raw.githubusercontent.com/wiki/computamike/scargo/Wildlife.ogv
-<video controls> 
-<source src=http://techslides.com/demos/sample-videos/small.webm type=video/webm> 
-<source src=http://techslides.com/demos/sample-videos/small.ogv type=video/ogg> 
-<source src=http://techslides.com/demos/sample-videos/small.mp4 type=video/mp4>
-<source src=http://techslides.com/demos/sample-videos/small.3gp type=video/3gp>
+<video width="400" controls>
+  <source src="https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/scargo-video.mp4" type="video/mp4">
+  Your browser does not support HTML5 video.
 </video>
+![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/scargo-video.mp4)
 
 ![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/continuous-integration-flowchart.png)
