@@ -1,0 +1,1 @@
+Notes about how Jenkins Build Process works
