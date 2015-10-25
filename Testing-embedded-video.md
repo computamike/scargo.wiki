@@ -1,7 +1,20 @@
-<video width="400" controls>
-  <source src="https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/scargo-video.mp4" type="video/mp4">
-  Your browser does not support HTML5 video.
+<!-- "Video For Everybody" http://camendesign.com/code/video_for_everybody -->
+<video controls="controls" poster="https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/snail-tales-logo.png" width="640" height="360">
+	<source src="https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/scargo-video.mp4" type="video/mp4" />
+	<object type="application/x-shockwave-flash" data="http://releases.flowplayer.org/swf/flowplayer-3.2.1.swf" width="640" height="360">
+		<param name="movie" value="http://releases.flowplayer.org/swf/flowplayer-3.2.1.swf" />
+		<param name="allowFullScreen" value="true" />
+		<param name="wmode" value="transparent" />
+		<param name="flashVars" value="config={'playlist':['https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fcomputamike%2Fscargo%2Fwiki-resources%2Fsnail-tales-logo.png',{'url':'https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fcomputamike%2Fscargo%2Fwiki-resources%2Fscargo-video.mp4','autoPlay':false}]}" />
+		<img alt="Snail Tales" src="https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/snail-tales-logo.png" width="640" height="360" title="No video playback capabilities, please download the video below" />
+	</object>
 </video>
+<p>
+	<strong>Download video:</strong> <a href="https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/scargo-video.mp4">MP4 format</a>
+</p>
+
+
+
 ![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/scargo-video.mp4)
 
 ![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/continuous-integration-flowchart.png)
