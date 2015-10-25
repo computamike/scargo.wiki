@@ -5,5 +5,6 @@ https://raw.githubusercontent.com/wiki/computamike/scargo/Wildlife.ogv
 <source src=http://techslides.com/demos/sample-videos/small.mp4 type=video/mp4>
 <source src=http://techslides.com/demos/sample-videos/small.3gp type=video/3gp>
 </video>
+![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/scargo-video.mp4)
 
 ![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/continuous-integration-flowchart.png)
