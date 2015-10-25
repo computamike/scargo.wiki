@@ -13,8 +13,4 @@
 	<strong>Download video:</strong> <a href="https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/scargo-video.mp4">MP4 format</a>
 </p>
 
-
-
-![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/scargo-video.mp4)
-
 ![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/continuous-integration-flowchart.png)
