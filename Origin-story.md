@@ -4,7 +4,7 @@ Dave wondered about the possibility of animating one of the short stories - so h
 
 Dave decided that it would be really cool if he could create an animated story based on that sound track - but to make it in such a way that others could build on the resources and objects that were created for it - and this informed his decision to use mainly open source technology to make this very simple 2d animated film.
 
-Scargo is a playful pun on the word "escargot" - and really means that it is the resources that were developed during the initial animation development and is what we refer to as a "Cargo" project.
+Scargo is a playful pun on the word "[escargot](https://en.wikipedia.org/wiki/Escargot)" - and really means that it is the resources that were developed during the initial animation development and is what we refer to as a "Cargo" project.
 
 In here you'll find all of the : 
 
