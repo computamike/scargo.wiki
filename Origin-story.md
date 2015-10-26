@@ -14,4 +14,4 @@ In here you'll find all of the :
 * Sound effects
 * And or course this wiki - where more information and learning resources will be deposited.
 
-So download 
+GitHb does support incident tickets - and we aim to use these to fix bugs in the various files here - but equally we're always ready to collaborate on improving the products here.  So if you have an improvement idea, or you can squish a bug then jump on in and go for it!
