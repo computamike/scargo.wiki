@@ -6,10 +6,9 @@ Dave decided that it would be really cool if he could create an animated story b
 
 Scargo is a playful pun on the word "escargot" - and really means that it is the resources that were developed during the initial animation development and is what we refer to as a "Cargo" project.
 
-In here you;ll find all of the :+1: 
+In here you'll find all of the : 
 
-*Characters & original design sketches
-*backgrounds
-*project files
-*sound effects
-*video project files (Kdenlive)
+* Characters & original design sketches
+* Backgrounds
+* Project files
+* Sound effects
