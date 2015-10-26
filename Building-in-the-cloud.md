@@ -17,3 +17,5 @@ To allow the script to take into consideration SIF files that may have changed, 
 
 ##Processing the Workfile
 If a workfile is passed into the application, Fixer.py iterates through each entry and tries to locate any movies that exist along side the entry, and deletes them.  This means that if a SIF file is modified, that it shown in the GIT Logs, and therefore any video file for it is removed.  The remainder of the script therefore only builds SIF files that are missing a video file - and the modified SIF file is then rendered.
+
+![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/continuous-integration-flowchart.png)
