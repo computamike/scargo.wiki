@@ -6,7 +6,7 @@ Dave decided that it would be really cool if he could create an animated story b
 
 Scargo is a playful pun on the word "[escargot](https://en.wikipedia.org/wiki/Escargot)" - and really means that it is the resources that were developed during the initial animation development and is what we refer to as a "Cargo" project.
 
-In here you'll find all of the : 
+In here you'll (eventually) find all of the : 
 
 * Characters & original design sketches
 * Backgrounds
@@ -14,4 +14,4 @@ In here you'll find all of the :
 * Sound effects
 * And or course this wiki - where more information and learning resources will be deposited.
 
-GitHb does support incident tickets - and we aim to use these to fix bugs in the various files here - but equally we're always ready to collaborate on improving the products here.  So if you have an improvement idea, or you can squish a bug then jump on in and go for it!
+GitHub does support incident tickets - and we aim to use these to fix bugs in the various files here - but equally we're always ready to collaborate on improving the products here.  So if you have an improvement idea, or you can squish a bug then jump on in and go for it!
