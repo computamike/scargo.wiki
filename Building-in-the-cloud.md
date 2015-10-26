@@ -1,7 +1,7 @@
 Part of the SCARGO project was to establish a film construction system.  We took the ideas of continuous integration and applied them to films.  
 
 ##Why does the build take so long?
-AS part of the build process, the server builds an MPEG file which can take considerable time to process.  This is due the fact that a vitalised server doesn't have a GPU present, and therefore we decided to try and reduce the re-work required, and to do this required some analysis of how the build process is triggered, and what happens when the build process is started.
+As part of the build process, the server builds an MPEG file which can take considerable time to process.  This is due the fact that a vitalised server doesn't have a GPU present, and therefore we decided to try and reduce the re-work required, and to do this required some analysis of how the build process is triggered, and what happens when the build process is started.
 
 ##How does the build process begin?
 Build typically starts when a user checks in a change by pushing up to the master branch.  GitHub is configured to call a [webhook](https://developer.github.com/webhooks/) upon pushing code to the repository.  This hook is used to inform the [[Jenkins]] server that the repository has updated.  This notification is used to then build the relevant projects based on the GiHhub repositories configured within the project.
