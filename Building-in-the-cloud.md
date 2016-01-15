@@ -21,4 +21,4 @@ If a workfile is passed into the application, Fixer.py iterates through each ent
 ![](https://raw.githubusercontent.com/wiki/computamike/scargo/wiki-resources/continuous-integration-flowchart.png)
 
 ##Bugs in the process
-As the project was building we started to notice a discrepancy between what we expected the build to look like, and the output from the build process.  In some instances the video was 6-7 seconds ahead of the audio.  This suggested that the video was processing faster than the audio.  This was identified as a bug in the rendering process for kdenlive
+As the project was building we started to notice a discrepancy between what we expected the build to look like, and the output from the build process.  In some instances the video was 6-7 seconds ahead of the audio.  This suggested that the video was processing faster than the audio.  This was identified as a [bug](https://bugs.kdenlive.org/view.php?id=3457) in the rendering process for kdenlive
