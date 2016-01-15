@@ -6,5 +6,5 @@ Your build server will need some form of operating system.  If you're using a ra
 
 ##Installing Pre-requisites
 At a terminal type the following command
-`sudo apt-get install jenkins kdenlive python 
+`sudo apt-get install jenkins kdenlive python `
 
