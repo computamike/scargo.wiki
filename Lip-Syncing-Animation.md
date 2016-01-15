@@ -20,7 +20,7 @@ both of them work on more or less the same principle, you defins what is said  i
 
 # Phenomes
 
-the easiest way to think of facial animation for speech is to use a small library of phenomes or face shapes for specific poses. you can have as many phenomes as you like but both these softwares use the the Preston Blair face shapes for lipsync and they work really well and are easy to put together:
+the easiest way to think of facial animation for speech is to use a small library of phenomes or face shapes for specific poses. you can have as many phenomes as you like but both these softwares use the the [[Preston Blair face shapes]] for lipsync and they work really well and are easy to put together:
 
 <<IMAGE>>
 
